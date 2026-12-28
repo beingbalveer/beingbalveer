@@ -11,16 +11,18 @@ Today I build AI systems end to end: architecture, cloud, delivery.
 **What I'm working on**
 
 - **[GraphMind](https://github.com/beingbalveer/GraphMind)** — open-source, AI-native
-  knowledge workspace. Conversations branch into a DAG instead of scrolling away;
-  `O(N)` token-budgeted lineage pruning, hybrid RRF retrieval over Postgres
-  (`tsvector` + `pgvector`), provider-agnostic core across Gemini, Claude, OpenAI,
-  DeepSeek and local Ollama.
-- **[Vantage](https://github.com/beingbalveer/Vantage)** — a fast, local review deck for
-  AI-agent commits. Tauri + Rust + Svelte, MIT, macOS/Windows/Linux, no telemetry.
-  Read-only code browser with blame and definition peek, one to three repos side by side,
-  heuristic triage for secrets / large deletions / dependency churn / removed tests, and a
-  persistent PTY terminal per repo. I built it because auditing agent output meant
-  alt-tabbing between VS Code, GitHub Desktop and a terminal all day.
+  learning workspace. Conversations branch into a DAG instead of scrolling away; a
+  roadmap generator and study planner sit on top of it, with spaced-repetition
+  reviews, quizzes, code challenges and teach-back sessions. Hybrid RRF retrieval
+  over Postgres (`tsvector` + `pgvector`), provider-agnostic core across Gemini,
+  Claude, OpenAI, DeepSeek and local Ollama. Apache-2.0.
+- **[Vantage](https://github.com/beingbalveer/Vantage)** — a fast, local, native GPUI
+  dashboard (Rust, MIT) for multi-repo git work: every branch, pending change and
+  working-tree state across your repos at a glance, built for a world where the
+  commits are written by AI agents. Signed in-app updates; v0.7.0.
+- **[Shelfmark](https://github.com/beingbalveer/shelfmark)** — a native macOS Markdown
+  reader and virtual library in Rust + GPUI (the framework behind Zed). No WebView,
+  no JavaScript runtime; Markdown is laid out and rendered natively with Metal. MIT.
 - **Production voice AI** — sub-600ms speech-to-speech over WebRTC, in-call tool
   execution, and code-mixed Hindi–English ASR for the Indian market.
 - **Deterministic agents** — a six-stage research pipeline that verifies every
