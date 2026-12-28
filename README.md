@@ -8,6 +8,8 @@ where I learned that the interesting failures are never in the model.
 
 Today I build AI systems end to end: architecture, cloud, delivery.
 
+**Currently building:** Shelfmark (native Mac Markdown library, Rust) and Vantage 0.7 (GPUI dashboard for AI-agent git work).
+
 **What I'm working on**
 
 - **[GraphMind](https://github.com/beingbalveer/GraphMind)** — open-source, AI-native
@@ -36,4 +38,4 @@ a business runs on.
 
 **Elsewhere**
 
-[balveerdhanoriya.com](https://balveerdhanoriya.com) · [LinkedIn](https://linkedin.com/in/balveer-dhanoriya)
+[balveerdhanoriya.com](https://balveerdhanoriya.com) · [LinkedIn](https://linkedin.com/in/balveer-dhanoriya) · balveerdhanoriya@gmail.com
